@@ -1,4 +1,4 @@
-import{a as E,$ as g,l as y,c as q,e as C,h as n}from"./cripto-BS1MBSxl.js";import{E as u,p as P,O as w}from"./escalas-BfyDwffk.js";const k=document.getElementById("app"),v=a=>{k.innerHTML=String(a),window.scrollTo(0,0)},p=(a,t)=>v(n`<main class="entrada"><h1>${a}</h1><p class="texto-suave">${t}</p></main>`),$=(a,t,o)=>n`<fieldset class="campo-opcoes"><legend>${t}</legend>
+import{a as E,$ as g,l as y,c as q,e as C,h as n}from"./cripto-GRSNWv_c.js";import{E as u,p as P,O as w}from"./escalas-NjefIJdm.js";const k=document.getElementById("app"),v=a=>{k.innerHTML=String(a),window.scrollTo(0,0)},p=(a,t)=>v(n`<main class="entrada"><h1>${a}</h1><p class="texto-suave">${t}</p></main>`),$=(a,t,o)=>n`<fieldset class="campo-opcoes"><legend>${t}</legend>
   <div class="segmentado compacto"><label><input type="radio" name="${a}" value="Não"><span>Não</span></label><label><input type="radio" name="${a}" value="Sim"><span>Sim</span></label></div>
   <textarea name="${a}Det" rows="2" placeholder="${o}"></textarea></fieldset>`;function D(a){const t=a.itens.includes("ficha"),o=a.itens.filter(s=>u[s]);return n`
     <main class="tela publica-tela">
@@ -36,7 +36,7 @@ import{a as E,$ as g,l as y,c as q,e as C,h as n}from"./cripto-BS1MBSxl.js";impo
         ${t?n`
         <section class="cartao secao-publica"><h2>Termo de consentimento</h2>
           <ul class="termo">${a.termo.map(s=>n`<li>${s}</li>`)}</ul>
-          <label class="interruptor"><input type="checkbox" name="aceito"> <span>Li e concordo com os termos acima e autorizo o uso dos meus dados para o atendimento psicológico.</span></label>
+          <label class="interruptor"><input type="checkbox" name="aceito"> <span>Li e concordo com os termos acima e estou ciente de como os meus dados serão tratados.</span></label>
           <label>Seu nome, como assinatura<input name="assinatura" autocomplete="name"></label>
         </section>`:""}
         <p class="alerta" id="erro" hidden></p>
