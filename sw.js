@@ -1,5 +1,5 @@
 // Service worker da versão web (iPhone/computador): abre sem internet e atualiza sozinho.
-const CACHE = 'escuta-v1';
+const CACHE = 'escuta-v2';
 const BASE = ['./', './index.html', './manifest.webmanifest', './icone-192.png', './icone.svg'];
 
 self.addEventListener('install', e => {
