@@ -1,5 +1,5 @@
 // Service worker da versão web (iPhone/computador): abre sem internet e atualiza sozinho.
-const CACHE = 'lumi-v6';
+const CACHE = 'lumi-v7';
 const BASE = ['./', './index.html', './manifest.webmanifest', './icone-192.png', './icone.svg'];
 
 self.addEventListener('install', e => {
